@@ -1,4 +1,4 @@
-# HollyEdit
+# HollyVision
 
 [Overview](overview)
 
