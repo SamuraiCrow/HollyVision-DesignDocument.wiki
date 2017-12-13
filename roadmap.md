@@ -1,6 +1,6 @@
 # Development Roadmap
 
-1. A Hollywood [table editor](tableedit)
-1. Add XML import and export plugin to the above
-1. A graphical [code editor](codeedit) based on the above
-1. A [GUI builder](GUIbuilder) based on the above
+1. A graphical [code editor](codeedit) that exports to Hollywood
+1. Merge the features of Hollywood Designer to become Hollywood Developer
+1. A graphical [plug-in editor](plugin) that exports to C
+1. A custom compiler front-end for either GCC or LLVM that ultimately merges the plug-in infrastructure with the scripting engine.
